@@ -1,1 +1,1 @@
-Instance a **Field** scene into a Battlefield node to create a special zone. Fields should be used whenever we need a pass-through zone. If you want a solid area, use a [[Wall|Walls]] instead.
+Instance a **Field** scene into a Battlefield node to create a special zone. Fields should be used whenever we need a pass-through zone with special behaviors. If you want a solid area, use a [[Wall|Walls]] instead.
