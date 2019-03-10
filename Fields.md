@@ -1,1 +1,9 @@
 Instance a **Field** scene into a Battlefield node to create a special zone. Fields should be used whenever we need a pass-through zone with special behaviors. If you want a solid area, use a [[Wall|Walls]] instead.
+
+Fields can be of various types.
+
+# Water
+Thrusters are disabled or have a reduced power when in water.
+
+# Trigger
+A trigger zone makea bombs detonate when they enter it or are created inside it.
