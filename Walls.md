@@ -1,4 +1,4 @@
-Instance a **Wall** scene into a Battlefield node to create a wall. Walls should be used whenever we need a solid area that cannot be passed through. If you want a pass-through area, use a [[Field|Fields] instead.
+Instance a **Wall** scene into a Battlefield node to create a wall. Walls should be used whenever we need a solid area that cannot be passed through. If you want a pass-through area, use a [[Field|Fields]] instead.
 
 ![wall options](https://github.com/notapixelstudio/superstarfighter/blob/master/docs/wiki/wall_options.png)
 
