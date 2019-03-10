@@ -13,3 +13,8 @@ Thrusters are disabled or have reduced power when in water.
 A trigger zone makes bombs detonate when they enter it or are created inside it.
 
 ![trigger field](https://github.com/notapixelstudio/superstarfighter/blob/master/docs/wiki/trigger.png)
+
+# Hostile
+A hostile field kills ships inside it, and also trigger bombs.
+
+![hostile field](https://github.com/notapixelstudio/superstarfighter/blob/master/docs/wiki/hostile_field.png)
