@@ -3,7 +3,7 @@ Instance a **Field** scene into a Battlefield node to create a special zone. Fie
 Fields can be of various types.
 
 # Water
-Thrusters are disabled or have a reduced power when in water.
+Thrusters are disabled or have reduced power when in water.
 
 ![water field](https://github.com/notapixelstudio/superstarfighter/blob/master/docs/wiki/water.png)
 
