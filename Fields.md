@@ -5,5 +5,7 @@ Fields can be of various types.
 # Water
 Thrusters are disabled or have a reduced power when in water.
 
+
+
 # Trigger
 A trigger zone makes bombs detonate when they enter it or are created inside it.
